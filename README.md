@@ -17,6 +17,10 @@ Giáo trình lập trình nhúng tiếng Việt · M2 · Học qua thực hành.
 
 [Tra cứu nhanh](https://ntthanh0hehe.github.io/embedded-engineering/#handbook) · [Dự án thực hành](https://ntthanh0hehe.github.io/embedded-engineering/#projects) · [Tài liệu tham khảo](https://ntthanh0hehe.github.io/embedded-engineering/#references)
 
+## ESP-IDF chuyên sâu
+
+[8 buổi thực hành ESP32 — GPIO, ISR, Timer, UART, NVS, Wi-Fi, HTTPS, MQTT](https://ntthanh0hehe.github.io/embedded-engineering/#esp32). Biên soạn dựa trên giáo trình ESP-IDF buổi 1–8 được cung cấp; ví dụ theo ESP-IDF 5.4, lưu ý khác biệt v6.0.
+
 ## Học offline
 
 ```bash
